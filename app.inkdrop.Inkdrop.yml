@@ -37,8 +37,8 @@ modules:
           - x86_64
         dest: inkdrop
         strip-components: 0
-        url: https://dist.inkdrop.app/releases/inkdrop-6.5.0-x64-linux.zip
-        sha256: f6be4b45ebd8db214b62518494a3ce0d5f07576003514aea846b58cabf4b6b5b
+        url: https://dist.inkdrop.app/releases/inkdrop-6.5.1-x64-linux.zip
+        sha256: f872fa92b89ef57ab11aeb0afd4dbe2694acdbbda87092aba5330202425e36da
         x-checker-data:
           type: json
           url: https://api.inkdrop.app/download/latest
@@ -52,8 +52,8 @@ modules:
           - aarch64
         dest: inkdrop
         strip-components: 0
-        url: https://dist.inkdrop.app/releases/inkdrop-6.5.0-arm64-linux.zip
-        sha256: 19fcef73078cefbafe9424991fbef507e81a9c887471cb9aaff5bfdec57d4a6b
+        url: https://dist.inkdrop.app/releases/inkdrop-6.5.1-arm64-linux.zip
+        sha256: 34fde9a2a9dd8d7cae8bc147d9de4cbb8783804bcb0ee3e2f3dee7872442868c
         x-checker-data:
           type: json
           url: https://api.inkdrop.app/download/latest
